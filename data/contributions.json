@@ -1,13 +1,13 @@
 {
  "username": "ZiadMD",
- "generated_at": "2026-12-26T11:06:07Z",
+ "generated_at": "2026-12-27T11:16:18Z",
  "year": 2026,
- "today": "2026-12-26",
- "total": 4101,
- "active_days": 358,
- "days_so_far": 360,
- "current_streak": 11,
- "longest_streak": 346,
+ "today": "2026-12-27",
+ "total": 4128,
+ "active_days": 359,
+ "days_so_far": 361,
+ "current_streak": 12,
+ "longest_streak": 339,
  "best_day": {
   "date": "2026-11-17",
   "count": 64
@@ -59,7 +59,7 @@
   },
   {
    "month": "2026-12",
-   "total": 263
+   "total": 290
   }
  ],
  "days": [
@@ -1453,7 +1453,7 @@
   },
   {
    "date": "2026-12-14",
-   "count": 3
+   "count": 2
   },
   {
    "date": "2026-12-15",
@@ -1489,7 +1489,7 @@
   },
   {
    "date": "2026-12-23",
-   "count": 10
+   "count": 25
   },
   {
    "date": "2026-12-24",
@@ -1501,11 +1501,11 @@
   },
   {
    "date": "2026-12-26",
-   "count": 2
+   "count": 11
   },
   {
    "date": "2026-12-27",
-   "count": 0
+   "count": 4
   },
   {
    "date": "2026-12-28",
